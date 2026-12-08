@@ -8,6 +8,7 @@ import QRPreview from './components/QRPreview';
 import Features from './components/Features';
 import HowItWorks from './components/HowItWorks';
 import Footer from './components/Footer';
+
 import { generateQRCode } from './services/qrService';
 
 export default function App() {
