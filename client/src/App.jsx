@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
+
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import QRGenerator from './components/QRGenerator';
@@ -6,7 +8,6 @@ import QRPreview from './components/QRPreview';
 import Features from './components/Features';
 import HowItWorks from './components/HowItWorks';
 import Footer from './components/Footer';
-import { Analytics } from '@vercel/analytics/react';
 import { generateQRCode } from './services/qrService';
 
 export default function App() {
