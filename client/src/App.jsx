@@ -209,6 +209,7 @@ export default function App() {
           </div>
         </div>
       )}
+      {/* Vercel Web Analytics */}
       <Analytics />
     </div>
   );
